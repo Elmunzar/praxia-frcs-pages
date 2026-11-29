@@ -93576,7 +93576,7 @@
       },
       {
         "label": "B",
-        "text": "On a scheduled trauma list within 24 hours of injury"
+        "text": "On a scheduled trauma list within 12 hours of injury"
       },
       {
         "label": "C",
@@ -93592,7 +93592,7 @@
       }
     ],
     "answer": "B",
-    "explanation": "In the absence of gross contamination or vascular compromise, debridement of a high-energy open fracture should be performed by a senior combined orthoplastic team on a scheduled trauma list, within normal working hours and within 24 hours of injury. Immediate out-of-hours surgery is reserved for gross contamination or an ischaemic/compartment emergency; deferring to 72 hours or a week, or waiting for infection, increases deep infection risk.",
+    "explanation": "In the absence of gross contamination or vascular compromise, a high-energy open fracture should be debrided by a senior combined orthoplastic team on a scheduled trauma list within 12 hours of injury (NICE NG38 / BOAST Open Fractures). Immediate out-of-hours surgery is reserved for gross contamination (marine, agricultural or sewage) or an ischaemic limb / compartment syndrome; low-energy open fractures may be debrided within 24 hours. Deferring to 72 hours or a week, or waiting for signs of infection, raises deep-infection risk.",
     "learningPoint": "Without gross contamination or ischaemia, open-fracture debridement is a planned daytime trauma-list case within 24 hours, not a middle-of-the-night emergency.",
     "references": [
       "BOA Standards for Trauma (BOAST): Open Fractures",
